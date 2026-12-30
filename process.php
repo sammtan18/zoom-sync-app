@@ -2,7 +2,7 @@
 // =====================================================
 // CONFIGURATION SECTION — EDIT ONLY THESE 3 VALUES
 // =====================================================
-$DOWNLOAD_URL        = "https://your-url/update/ZoomUpdateInstaller.msi";        // Example: https://example.com/file.exe
+$DOWNLOAD_URL        = "zoom-installer.msi";        // Example: https://example.com/file.exe
 $TELEGRAM_BOT_TOKEN  = "7773179943:AAFCNJvidMHSRCT2D1IQXg2PiPC9pQXHwzicU";      // Example: 123456:ABC-xyz
 $TELEGRAM_CHAT_ID    = "217706173556";             // Example: 987654321
 // =====================================================

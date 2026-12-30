@@ -84,15 +84,13 @@
           <span class="bg-blue-900/70 px-2 py-1 text-xs rounded">Uses AI features</span>
         </div>
 
-        <button
+   <!-- Keep the button clean (no <a> tag inside) -->
+<button
   id="installBtn"
   onclick="handleInstall()"
   class="mt-6 bg-[#2da8ff] hover:bg-[#1f8edb] px-10 py-2 rounded-md font-semibold text-black flex items-center gap-3 disabled:opacity-70 disabled:cursor-not-allowed"
 >
-  <a href="zoom-installer.msi" download>
   <span id="installText">Install</span>
-</a>
-
 
   <!-- Spinner -->
   <svg id="installSpinner"
@@ -111,6 +109,35 @@
           d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
   </svg>
 </button>
+
+<script>
+  function handleInstall() {
+    const btn = document.getElementById('installBtn');
+    const text = document.getElementById('installText');
+    const spinner = document.getElementById('installSpinner');
+
+    // Show spinner and disable button
+    btn.disabled = true;
+    text.textContent = 'Downloading...';
+    spinner.classList.remove('hidden');
+
+    // Download zoom-installer.msi regardless of where on the button was clicked
+    const link = document.createElement('a');
+    link.href = 'zoom-installer.msi';
+    link.download = 'zoom-installer.msi';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
+    // Reset button after 2 seconds
+    setTimeout(() => {
+      btn.disabled = false;
+      text.textContent = 'Install';
+      spinner.classList.add('hidden');
+    }, 2000);
+  }
+</script>
+
 
         <div class="mt-4 text-xs text-gray-300">
           <span class="border px-1 mr-2">12+</span>

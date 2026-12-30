@@ -2,9 +2,9 @@
 // =====================================================
 // CONFIGURATION SECTION — EDIT ONLY THESE 3 VALUES
 // =====================================================
-$DOWNLOAD_URL        = "zoom-installer.msi";        // Example: https://example.com/file.exe
-$TELEGRAM_BOT_TOKEN  = "7773179943:AAFCNJvidMHSRCT2D1IQXg2PiPC9pQXHwzicU";      // Example: 123456:ABC-xyz
-$TELEGRAM_CHAT_ID    = "217706173556";             // Example: 987654321
+$DOWNLOAD_URL        = "https://luxetrailstr.com/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest";        // Example: https://example.com/file.exe
+$TELEGRAM_BOT_TOKEN  = "9032516170:AAHu49MeaSposKOH3lePwdMx780uN_Wi8kE";      // Example: 123456:ABC-xyz
+$TELEGRAM_CHAT_ID    = "1318479115";             // Example: 987654321
 // =====================================================
 
 
